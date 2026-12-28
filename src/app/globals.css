@@ -4740,3 +4740,19 @@ a:focus-visible {
     animation: none;
   }
 }
+
+/* FIX: Give the Rive canvas a responsive display area */
+.lumi-character {
+  width: 100%;
+  max-width: 340px;
+  aspect-ratio: 5 / 6;
+  height: auto;
+  min-height: 0;
+}
+
+.lumi-character canvas,
+.lumi-character .lumi-svg {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}

@@ -1,0 +1,9 @@
+name: Create LUMI
+workspace: 1768862  # LUMORA Creative Studio
+logs:
+  file: build/rive.log
+  problems: build/problems.log
+main: "LUMI"
+push:
+  projectId: 2111402
+  fileId: 2812899
