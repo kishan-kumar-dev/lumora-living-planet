@@ -2,11 +2,11 @@
 
 > A little world full of wonder. A magical interactive adventure where every crystal brings a forgotten world back to life.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20LUMORA-19A77A?style=for-the-badge)](https://lumora-living-planet.vercel.app/)
-[![Next.js](https://img.shields.io/badge/Next.js-16.5.3-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.3.1-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss)](https://tailwindcss.com/)
+
+
+
+\
+
 
 ## 🌍 Overview
 
@@ -14,19 +14,20 @@ LUMORA — The Living Planet is an interactive fantasy-world experience built ar
 
 Somewhere beyond the stars, a forgotten magical island is waiting to awaken. Players explore the world, discover five hidden crystals, meet Lumi — a tiny magical guardian — and restore the island's lost energy.
 
-The experience combines an atmospheric visual environment, interactive gameplay, character animations, sound effects, and a responsive interface to create a small magical adventure.
+The experience combines atmospheric visual design, interactive gameplay, Rive-powered character animation, sound effects, and a responsive interface to create a little magical adventure.
 
 ## 🚀 Live Experience
 
-Play LUMORA:  
-https://lumora-living-planet.vercel.app/
+Play LUMORA:
+[https://lumora-living-planet.vercel.app/](https://lumora-living-planet.vercel.app/)
 
-GitHub Repository:  
-https://github.com/kishan-kumar-dev/lumora-living-planet
+GitHub Repository:
+[https://github.com/kishan-kumar-dev/lumora-living-planet](https://github.com/kishan-kumar-dev/lumora-living-planet)
 
 ## ✨ Features
 
 ### 🌌 Magical World
+
 - Atmospheric fantasy environment.
 - Floating island with a magical castle.
 - Glowing moon, aurora effects, and stars.
@@ -35,6 +36,7 @@ https://github.com/kishan-kumar-dev/lumora-living-planet
 - Responsive layout for different screen sizes.
 
 ### 💎 Interactive Crystal Collection
+
 - Five collectible magical crystals.
 - Click crystals to collect them.
 - Real-time collection counter.
@@ -42,15 +44,18 @@ https://github.com/kishan-kumar-dev/lumora-living-planet
 - Crystal collection notifications.
 - Progress-based gameplay.
 
-### 🧚 Meet Lumi
+### 🧚 Meet Lumi — Magical Guardian
+
 - Custom-designed magical guardian character.
-- SVG-based character illustration.
-- Natural blinking effects.
-- Character expressions respond to gameplay.
-- Celebration behavior when crystals are collected.
+- Rive-powered character asset.
+- Rive artboard named `LUMI`.
+- Integrated Rive state machine named `LUMI Idle`.
+- Character rendered using `@rive-app/react-canvas`.
+- Character celebration effects when crystals are collected.
 - Special appearance when the world is restored.
 
 ### 🎮 Gameplay
+
 - Start adventure.
 - Collect all five crystals.
 - Track crystal energy.
@@ -61,6 +66,7 @@ https://github.com/kishan-kumar-dev/lumora-living-planet
 - Victory celebration after restoring Lumora.
 
 ### 🔊 Sound Effects
+
 - Crystal collection sound.
 - World restoration celebration melody.
 - Sound toggle.
@@ -68,6 +74,7 @@ https://github.com/kishan-kumar-dev/lumora-living-planet
 - Graceful fallback if audio is unavailable.
 
 ### 💾 Saved Progress
+
 - Saves collected crystals.
 - Saves restoration status.
 - Saves game-start status.
@@ -75,6 +82,7 @@ https://github.com/kishan-kumar-dev/lumora-living-planet
 - Handles unavailable or invalid local storage data.
 
 ### 📱 Responsive Experience
+
 - Desktop layout.
 - Tablet layout.
 - Mobile-friendly sections.
@@ -83,27 +91,38 @@ https://github.com/kishan-kumar-dev/lumora-living-planet
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| Next.js 16 | React framework |
-| React 19 | UI development |
-| TypeScript | Type safety |
-| Tailwind CSS 4 | Styling foundation |
-| CSS3 | Custom animations and visual effects |
-| SVG | Custom Lumi character |
-| Web Audio API | Sound effects |
-| Local Storage | Save game progress |
-| Git & GitHub | Version control |
-| Vercel | Deployment |
+| Technology             | Purpose                                    |
+| ---------------------- | ------------------------------------------ |
+| Next.js 16             | React framework                            |
+| React 19               | UI development                             |
+| TypeScript 5           | Type safety                                |
+| Tailwind CSS 4         | Styling foundation                         |
+| CSS3                   | Custom animations and visual effects       |
+| Rive                   | Animated character asset and state machine |
+| @rive-app/react-canvas | Rive integration in React                  |
+| SVG                    | Custom vector graphics                     |
+| Web Audio API          | Sound effects                              |
+| Local Storage          | Save game progress                         |
+| Git & GitHub           | Version control                            |
+| Vercel                 | Deployment                                 |
 
 ## 📂 Project Structure
 
 ```text
 lumora/
 │
+├── Create LUMI/
+│   ├── AGENTS.md
+│   ├── rive.yaml
+│   └── scene.rml
+│
 ├── public/
-│   └── images/
-│       └── lumi-concept.png
+│   ├── images/
+│   │   ├── lumi-concept.png
+│   │   └── lumora-assets/
+│   │       └── lumora-complete-artwork.png
+│   │
+│   └── lumi.riv
 │
 ├── src/
 │   ├── app/
@@ -186,11 +205,11 @@ npm run start
 ## 🎯 How to Play
 
 1. Open the LUMORA experience.
-2. Click Start adventure.
+2. Click Start Adventure.
 3. Explore the floating island.
 4. Find and click all five magical crystals.
 5. Watch your crystal energy progress increase.
-6. Once all five crystals are collected, click Restore the world.
+6. Once all five crystals are collected, restore the world.
 7. Enjoy the restoration celebration!
 
 Keyboard shortcut: Press `Escape` to pause or resume your adventure.
@@ -215,21 +234,22 @@ The goal is to create a peaceful, welcoming, and memorable interactive experienc
 
 Potential future enhancements include:
 
-- Integration of a genuine Rive-powered character animation.
-- Interactive Rive state machines.
-- More magical environments and islands.
+- More magical environments and floating islands.
 - Additional quests and collectible items.
-- New character expressions and interactions.
+- Expanded Rive character interactions and expressions.
 - More sound and ambient music options.
 - Expanded gameplay and exploration.
+- Additional interactive Rive animations.
 
 ## 📌 Project Status
 
 Current status: Developed and deployed.
 
-The current experience uses React, TypeScript, CSS, and SVG for its interface, character, and interactions.
+LUMORA includes an interactive five-crystal adventure, saved gameplay progress, sound effects, a responsive fantasy environment, and a Rive-powered Lumi character.
 
-A Rive animation asset and Rive Editor integration are not included in the current implementation.
+The Rive character asset is integrated into the Next.js application using `@rive-app/react-canvas`. The gameplay and crystal collection logic are managed by React.
+
+The project is deployed on Vercel and its source code is available on GitHub.
 
 ## 👨‍💻 Developer
 
@@ -237,8 +257,8 @@ Kishan Modi
 
 Full Stack Developer | React.js | Next.js | TypeScript | Node.js
 
-- GitHub: https://github.com/kishan-kumar-dev
-- Portfolio: https://kishan-modi-portfolio.vercel.app/
+- GitHub: [https://github.com/kishan-kumar-dev](https://github.com/kishan-kumar-dev)
+- Portfolio: [https://kishan-modi-portfolio.vercel.app/](https://kishan-modi-portfolio.vercel.app/)
 
 ## 📄 License
 
@@ -246,8 +266,4 @@ This project is currently provided for demonstration and portfolio purposes. No 
 
 ---
 
-<p align="center">
-  <strong>✨ LUMORA — A little world full of wonder. ✨</strong>
-  <br />
-  Made with creativity and code.
-</p>
+\<p align="center">   \<strong>✨ LUMORA — A little world full of wonder. ✨\</strong>   \<br />   Made with creativity and code. \</p>
