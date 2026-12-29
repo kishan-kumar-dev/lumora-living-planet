@@ -2,12 +2,6 @@
 
 > A little world full of wonder. A magical interactive adventure where every crystal brings a forgotten world back to life.
 
-
-
-
-\
-
-
 ## 🌍 Overview
 
 LUMORA — The Living Planet is an interactive fantasy-world experience built around exploration, discovery, and restoration.
@@ -18,11 +12,19 @@ The experience combines atmospheric visual design, interactive gameplay, Rive-po
 
 ## 🚀 Live Experience
 
-Play LUMORA:
+ Play LUMORA:
+
 [https://lumora-living-planet.vercel.app/](https://lumora-living-planet.vercel.app/)
 
-GitHub Repository:
+ GitHub Repository:
+
 [https://github.com/kishan-kumar-dev/lumora-living-planet](https://github.com/kishan-kumar-dev/lumora-living-planet)
+
+## 🎬 Project Demo
+
+Watch the LUMORA gameplay and project walkthrough:
+
+[▶ Watch LUMORA — The Living Planet (Video Demo)](https://drive.google.com/file/d/1I-6Kuxf9LJ6Jus9W0KEIlBmB3Y9EF4RJ/view?usp=drive_link)
 
 ## ✨ Features
 
@@ -243,7 +245,7 @@ Potential future enhancements include:
 
 ## 📌 Project Status
 
-Current status: Developed and deployed.
+**Current status:** Developed and deployed.
 
 LUMORA includes an interactive five-crystal adventure, saved gameplay progress, sound effects, a responsive fantasy environment, and a Rive-powered Lumi character.
 
@@ -253,7 +255,7 @@ The project is deployed on Vercel and its source code is available on GitHub.
 
 ## 👨‍💻 Developer
 
-Kishan Modi
+  Kishan Modi
 
 Full Stack Developer | React.js | Next.js | TypeScript | Node.js
 
@@ -266,4 +268,8 @@ This project is currently provided for demonstration and portfolio purposes. No 
 
 ---
 
-\<p align="center">   \<strong>✨ LUMORA — A little world full of wonder. ✨\</strong>   \<br />   Made with creativity and code. \</p>
+<p align="center">
+  <strong>✨ LUMORA — A little world full of wonder. ✨</strong>
+  <br />
+  Made with creativity and code.
+</p>
